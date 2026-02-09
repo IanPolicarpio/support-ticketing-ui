@@ -75,24 +75,24 @@ Built using **Laravel + React (Inertia.js)**, this project demonstrates a profes
 
 2. **Install Backend Dependencies:**
    ```bash
-composer install
+    composer install
 
 3. **Install Frontend Dependencies:**
    ```bash
-npm install
-npm install lucide-react --legacy-peer-deps
+    npm install
+    npm install lucide-react --legacy-peer-deps
 
 4. **Environment Setup:**
    ```bash
-cp .env.example .env
-php artisan key:generate
+    cp .env.example .env
+    php artisan key:generate
 
 5. **Start the Development Server: Terminal 1 (Backend):**
    ```bash
-php artisan serve
+    php artisan serve
 
 6. **Terminal 2 (Frontend Build):**
    ```bash
-npm run build
+    npm run build
 
 Access the App: Open http://127.0.0.1:8000 in your browser. Register a new account to see the dashboard.
